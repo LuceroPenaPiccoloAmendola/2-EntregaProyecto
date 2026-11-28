@@ -158,9 +158,9 @@ JOIN ClimaBimestral c ON a.anio = c.anio AND a.bimestre = c.bimestre
 ORDER BY a.anio, a.bimestre;
 ```
 
-![Resultado de la Consulta 1 en pgAdmin](img/Consulta1.png)
-![Resultado de la Consulta 2 en pgAdmin](img/Consulta2.png)
-![Resultado de la Consulta 3 en pgAdmin](img/Consulta3.png)
+![Resultado de la Consulta 1 en pgAdmin](img/Consulta1.jpeg)
+![Resultado de la Consulta 2 en pgAdmin](img/Consulta2.jpeg)
+![Resultado de la Consulta 3 en pgAdmin](img/Consulta3.jpeg)
 
 ### Correspondencia entre el Álgebra Relacional y SQL
 * **Selección ($\sigma$) $\leftrightarrow$ `WHERE`:** Filtra horizontalmente las tuplas que cumplen el predicado (`alcaldia = 'Iztapalapa'` en la Consulta 1; `t.anio = 2019` en la Consulta 2).
