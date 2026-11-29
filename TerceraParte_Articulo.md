@@ -10,7 +10,7 @@
 
 Hurtado Avilés, G., Velázquez Arrieta, E. U., Pulido Morales, O. F., García López, E., Hernández Martínez, C. A., & Zagal Flores, R. E. (2026). *Territorial Information Retrieval from Heterogeneous Open Data: Extending a Water Data Warehouse from Mexico City to its Metropolitan Area* [Manuscript]. Escuela Superior de Cómputo, Instituto Politécnico Nacional. https://github.com/gabrielhuav/Data%20Warehouse%20IJCOPI/blob/main/paper/ijcopi/dw%20agua%20IJCOPI%20v3%20grafo.docx
 
-*(Nota: El manuscrito no cuenta aún con DOI asignado en el archivo de trabajo).*
+
 
 ---
 
@@ -77,9 +77,3 @@ Frente a la versión previa revisada en el primer parcial (correspondiente al ar
 
 ---
 
-## 3. Control de Aportaciones del Equipo *(Completar antes de subir al README)*
-
-| Integrante | Aportaciones en el Proyecto (Segunda y Tercera Parte) |
-| :--- | :--- |
-| **Integrante 1 (Daniel / Lucero)** | Configuración y despliegue en GitHub Pages del fork `Data_Warehouse_static`, verificación del esquema y tablas en PostgreSQL/pgAdmin, formulación de consultas en álgebra relacional, árboles de operadores y SQL, análisis del manuscrito v3 y redacción de propuestas de mejora. |
-| **Integrante 2 *(si aplica)*** | *(Indicar actividades realizadas: pruebas en RelaX, validación de resultados, elaboración de presentación y apoyo en exposición).* |
