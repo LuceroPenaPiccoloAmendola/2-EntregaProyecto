@@ -2,6 +2,7 @@
 Nombres: 
 - Daniel Eduardo Lucero Peña
 - Fiorella Karina del Carmen Piccolo Amendola
+
 Grupo: 3CV2
 Carrera: Ingeniería en Sistemas Computacionales
 
